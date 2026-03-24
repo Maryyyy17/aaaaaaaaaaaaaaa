@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AR.js Exemplo</title>
+  <!-- Incluindo as bibliotecas necessárias -->
+  <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+  <script src="https://raw.githack.com/AR-js-org/AR.js/master/aframe/build/aframe-ar.js"></script>
+</head>
+<body style="margin: 0; overflow: hidden;">
+  
+  <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;">
+    
+    <!-- Luz ambiente -->
+    <a-light type="ambient" color="#ffffff" intensity="0.5"></a-light>
+    <!-- Luz direcional para melhor visualização -->
+    <a-light type="directional" intensity="1" position="1 2 1"></a-light>
+    
+    <!-- Marcador padrão Hiro -->
+    <a-marker preset="hiro">
+      <a-sphere id="sphere1" position="0 0.5 0" radius="0.5" color="#FF0000"></a-sphere>
+    </a-marker>
+    
+    <!-- Marcador padrão Kanji -->
+    <a-marker preset="kanji">
+      <a-sphere id="sphere2" position="0 0.5 0" radius="0.5" color="#00FF00"></a-sphere>
+    </a-marker>
+    
+    <!-- Câmera -->
+    <a-entity camera></a-entity>
+  </a-scene>
+</body>
+</html>
